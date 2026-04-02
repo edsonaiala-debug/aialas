@@ -1,0 +1,40 @@
+"Preciso criar um Web App em Python utilizando a biblioteca Streamlit para gerenciamento financeiro pessoal. O aplicativo deve ser versionado no GitHub e utilizar uma Google Sheet (Planilha do Google) como banco de dados em tempo real."
+
+Estrutura de Dados (Google Sheets):
+O app deve se conectar a uma planilha com duas abas:
+
+'Geral': Colunas [Data, Descrição, Categoria, Valor, Status (Pago/Pendente)].
+
+'Terceiros': Colunas [Data, Descrição, Valor, Nome da Pessoa, Status de Reembolso].
+
+Funcionalidades Exigidas:
+
+Aba 1: Gastos Mensais
+
+Formulário para entrada de despesas (Descrição, Valor, Categoria).
+
+Dashboard simples que mostre o total de gastos do mês atual.
+
+Gráfico de pizza por categoria.
+
+Cálculo de 'Saldo Restante' baseado em uma receita mensal fixa definida pelo usuário.
+
+Aba 2: Cartão (Empréstimos/Terceiros)
+
+Formulário para registrar compras feitas para amigos/familiares no meu cartão.
+
+Campo para selecionar quem é o 'Dono' da despesa.
+
+Lista de despesas pendentes por pessoa.
+
+Cálculo automático de quanto cada pessoa me deve no total.
+
+Requisitos Técnicos:
+
+Conectividade: Use a biblioteca streamlit-gsheets ou gspread para a conexão com a planilha.
+
+Segurança: O código deve estar pronto para ler as credenciais do Google via st.secrets (para que eu possa subir no GitHub sem expor chaves privadas).
+
+Interface: Limpa, intuitiva e com suporte a modo escuro.
+
+Hospedagem: Inclua um arquivo requirements.txt necessário para o deploy no Streamlit Cloud através do GitHub.

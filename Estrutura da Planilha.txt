@@ -1,0 +1,40 @@
+📊 Estrutura da Planilha
+A planilha deve conter duas abas:
+Aba: Geral
+Table
+Data	Descrição	Categoria	Valor	Status
+Aba: Terceiros
+Table
+Data	Descrição	Valor	Nome da Pessoa	Status de Reembolso
+📝 Licença
+MIT License - Livre para uso pessoal e comercial.
+plain
+Copy
+
+## 🎯 Como Usar
+
+### Passo a passo para configurar:
+
+1. **Criar projeto no Google Cloud** [^4^]:
+   - Acesse [Google Cloud Console](https://console.cloud.google.com/)
+   - Crie novo projeto → Ative Google Sheets API e Google Drive API
+
+2. **Criar Service Account**:
+   - APIs & Services → Credentials → Create Credentials → Service Account
+   - Crie uma chave JSON e baixe o arquivo
+
+3. **Configurar Planilha**:
+   - Crie uma planilha no Google Sheets
+   - Adicione duas abas: "Geral" e "Terceiros"
+   - Compartilhe com o email da Service Account (modo Editor)
+
+4. **Configurar Secrets**:
+   - Local: Cole as credenciais em `.streamlit/secrets.toml`
+   - Cloud: Cole no painel de Secrets do Streamlit Cloud
+
+5. **Deploy**:
+   - Suba para GitHub (sem o secrets.toml)
+   - Conecte ao Streamlit Cloud
+   - Configure as secrets no painel
+
+O aplicativo está pronto para uso com interface moderna, modo escuro nativo, gráficos interativos com Plotly e sincronização em tempo real com Google Sheets!
